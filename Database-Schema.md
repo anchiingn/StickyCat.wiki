@@ -1,1 +1,1 @@
-![Screen Shot 2024-01-03 at 11 04 35 AM](https://github.com/anchiingn/StickyCat/assets/132519374/e11feb6f-03b7-4f99-ad16-180ed543e146)
+![Screen Shot 2024-01-03 at 12 36 45 PM](https://github.com/anchiingn/StickyCat/assets/132519374/d428b10f-c13b-43b5-aade-a78bf9d47854)
