@@ -8,14 +8,14 @@
    - Users should be able to delete stickers they created.
 
 
-##  Comments
-   - Users should be able to view all comments on a sticker.
+##  Reviews
+   - Users should be able to view all reviews on a sticker.
 
-   - Users should be able to create new comments on a sticker.
+   - Users should be able to create new reviews on a sticker.
 
-   - Users should be able to update their comments.
+   - Users should be able to update their reviews.
 
-   - Users should be able to delete their comments.
+   - Users should be able to delete their reviews.
 
 
 ##  Favorites
