@@ -48,7 +48,7 @@
       * So that I can see the recent sticker that may interest me.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific sticker.
-   * When I'm on the `/stickers/:id` page:
+     When I'm on the `/stickers/:id` page:
       * I can view the content of the sticker.
 
 * As a logged in user I want to be able to see a list of all of the stickers I have created.
