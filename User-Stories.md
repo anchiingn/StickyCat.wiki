@@ -112,13 +112,13 @@
 * When I'm on the `/` or `/stickers/:id` pages:
 * If there are any stickers that I would like to add I can click on the favorite button to add to a list of favorite stickers.
 
-### View Saved Questions
+### View Favorite Stickers
 
 * As a logged in user, by clicking on a “Favorites” button, I want to be able to view all my stickers.
 	* When I’m on the ‘/favorite page:
 	 	* I want to be able to view stickers that I favorired
 
-### Delete Saved Questions
+### Delete Favorite Stickers
 * As a logged in user, by clicking on a “Favorites” button, I want to be able to view all my stickers, with a button that gives the option to delete.
 
 	* When I’m on the ‘/favorite’ page:
@@ -132,13 +132,13 @@
 * When I'm on the `/` or `/stickers/:id` pages:
 * If there are any stickers that I would like to add I can click on the “Add to Cart” button to add to cart.
 
-### View Saved Questions
+### View Stickers in Cart
 
 * As a logged in user, by clicking on a “Add to Cart” button, I want to be able to view all my stickers.
 	* When I’m on the ‘/cart page:
 	 	* I want to be able to view stickers that I add to cart.
 
-### Delete Saved Questions
+### Delete Stickers in Cart
 * As a logged in user, by clicking on a “Add to Cart” button, I want to be able to view all my stickers, with a button that gives the option to delete.
 
 	* When I’m on the ‘/cart page:
