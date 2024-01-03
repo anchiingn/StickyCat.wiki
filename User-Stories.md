@@ -75,32 +75,32 @@
   * When I'm on the `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a sticker I have posted.
     	* So that if I have no longer interest nor want to share with the other I can easily remove it.
-## Comments
+## Reviews
 
-### Viewing Comments
+### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a list of the comments
+* As a logged in _or_ logged out user, I want to be able to view a list of the reviews
   * When I'm on the `/stickers/id page:
-    * I can view the most recent comments.
-      * So that I can read and interact with the most recent comments.
+    * I can view the most recent reviews.
+      * So that I can read and interact with the most recent reviews.
 
-### Create Comments
+### Create Reviews
 
-* As a logged in user, I want to be able to post new comments.
+* As a logged in user, I want to be able to post new reviews.
   * When I'm on the `/stickers/id` page:
-    * I can click on the comment and create a comment
-      * So that I can create a comment to a sticker
+    * I can click on the review and create a review
+      * So that I can create a review on a sticker
 
-### Updating Comments
+### Updating Reviews
 
-* As a logged in user, I want to be able to edit my comments by clicking on a pop up with the delete option.
+* As a logged in user, I want to be able to edit my reviews by clicking on a pop up with the edit option.
   * When I'm on the `/stickers/:id` pages:
-    * If I’m a logged in user, I should click on an edit button to edit the comments I’ve made. 
-    	* So that I can edit my comments if I need to.
+    * If I’m a logged in user, I should click on an edit button to edit the reviews I’ve made. 
+    	* So that I can edit my reviews if I need to.
 
-### Deleting Comments
+### Deleting Reviews
 
-* As a logged in user, I want to be able to delete my comment by clicking a pop up with the delete option.
+* As a logged in user, I want to be able to delete my review by clicking a pop up with the delete option.
    * When I'm on the `/stickers/:id` pages:
-    * If I’m a logged in user, I should click on a popup option to delete the comments I’ve made. 
+    * If I’m a logged in user, I should click on a popup option to delete the reviews I’ve made. 
 
