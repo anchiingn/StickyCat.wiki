@@ -104,3 +104,42 @@
    * When I'm on the `/stickers/:id` pages:
     * If I’m a logged in user, I should click on a popup option to delete the reviews I’ve made. 
 
+## Favorites
+
+###  Add Favorite Stickers
+
+* As a logged in user, by clicking on the “Favorites” button I want to be able to add stickers to favorites.
+* When I'm on the `/` or `/stickers/:id` pages:
+* If there are any stickers that I would like to add I can click on the favorite button to add to a list of favorite stickers.
+
+### View Saved Questions
+
+* As a logged in user, by clicking on a “Favorites” button, I want to be able to view all my stickers.
+	* When I’m on the ‘/favorite page:
+	 	* I want to be able to view stickers that I favorired
+
+### Delete Saved Questions
+* As a logged in user, by clicking on a “Favorites” button, I want to be able to view all my stickers, with a button that gives the option to delete.
+
+	* When I’m on the ‘/favorite’ page:
+		*An option to delete stickers from my favorite is available
+
+## Carts
+
+###  Add Stickers to Cart
+
+* As a logged in user, by clicking on the “Add to Cart” button I want to be able to add stickers to cart.
+* When I'm on the `/` or `/stickers/:id` pages:
+* If there are any stickers that I would like to add I can click on the “Add to Cart” button to add to cart.
+
+### View Saved Questions
+
+* As a logged in user, by clicking on a “Add to Cart” button, I want to be able to view all my stickers.
+	* When I’m on the ‘/cart page:
+	 	* I want to be able to view stickers that I add to cart.
+
+### Delete Saved Questions
+* As a logged in user, by clicking on a “Add to Cart” button, I want to be able to view all my stickers, with a button that gives the option to delete.
+
+	* When I’m on the ‘/cart page:
+		*An option to delete stickers from my cart is available
